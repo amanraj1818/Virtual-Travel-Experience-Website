@@ -1,10 +1,11 @@
 # ✈️ Wanderlust — Virtual Travel Experience Website
 
-A stunning, fully interactive virtual travel experience website built with **pure HTML, CSS, and JavaScript**. Explore destinations, watch travel videos, navigate maps, plan trips with smart budgeting, and save itineraries with localStorage — all from your browser.
-
+[![Live Demo](https://img.shields.io/badge/Demo-Live_Site-brightgreen?style=for-the-badge)](https://amanraj1818.github.io/Virtual-Travel-Experience-Website/)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+A stunning, fully interactive virtual travel experience website built with **pure HTML, CSS, and JavaScript**. Explore destinations, watch travel videos, navigate maps, plan trips with smart budgeting, and save itineraries with localStorage — all from your browser.
 
 ---
 
@@ -141,6 +142,14 @@ This project is open source under the [MIT License](LICENSE).
 - **Fonts**: [Google Fonts](https://fonts.google.com)
 - **Maps**: [Google Maps Embed API](https://developers.google.com/maps)
 - **Videos**: [YouTube](https://youtube.com)
+
+---
+
+## 👨‍💻 Author
+
+**Aman Raj**
+- **GitHub:** [@amanraj1818](https://github.com/amanraj1818)
+- **Repository:** [Virtual-Travel-Experience-Website](https://github.com/amanraj1818/Virtual-Travel-Experience-Website)
 
 ---
 
